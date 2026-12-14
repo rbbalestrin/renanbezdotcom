@@ -3,6 +3,7 @@
   "framework": null,
   "buildCommand": "pnpm build",
   "redirects": [
-    { "source": "/uses", "destination": "https://uses.renanbez.com/", "permanent": true }
+    { "source": "/uses", "destination": "https://uses.renanbez.com/", "permanent": true },
+    { "source": "/uses/", "destination": "https://uses.renanbez.com/", "permanent": true }
   ]
 }

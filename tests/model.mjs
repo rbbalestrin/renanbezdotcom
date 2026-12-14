@@ -241,7 +241,9 @@ for (const [path, title] of Object.entries({
   if (path === '/uses') {
     assert(text.includes('http-equiv="refresh" content="0;url=' + places.uses.path + '"'))
     const { redirects } = JSON.parse(readFileSync('vercel.json', 'utf8'))
-    assert(redirects.some(r => r.source === path && r.destination === places.uses.path && r.permanent))
+    for (const source of ['/uses', '/uses/']) {
+      assert(redirects.some((r) => r.source === source && r.destination === places.uses.path && r.permanent))
+    }
   }
   if (path === '/') {
     assert(text.includes('/favicon.svg'))

@@ -1,7 +1,7 @@
 export const places = {
   about: { name: 'About', path: '/about' },
   works: { name: 'Work', path: '/works' },
-  uses: { name: 'Uses', path: '/uses' },
+  uses: { name: 'Uses', path: 'https://uses.renanbez.com/' },
   writing: { name: 'Substack', path: 'https://renanbez.substack.com/' },
   cinema: { name: 'Letterboxd', path: 'https://letterboxd.com/rbbalestrin/' },
   books: { name: 'Bookshelf', path: '/books' },

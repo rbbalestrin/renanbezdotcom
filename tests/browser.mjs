@@ -155,7 +155,7 @@ try {
       assert.equal(labelledBy, 'panel-title')
       assert((await page.locator('#panel-title').textContent()).trim().length > 0)
       await capture(key)
-      if (key === 'books' || key === 'uses') await page.mouse.click(20, 22)
+      if (key === 'books') await page.mouse.click(20, 22)
       else await page.keyboard.press('Escape')
       await page.waitForURL(url + '/')
       assert(await canvas.evaluate((el) => el === document.querySelector('canvas')))

@@ -37,7 +37,7 @@ Para testar o navegador com Playwright, execute `pnpm exec playwright install ch
 | Shih Tzu | Acorda, se espreguiça e abana a cauda |
 | Lareira | Aumenta a chama |
 
-Clique em Renan Bez ou use Tab para acessar os cinco links e o controle de som. O Shih Tzu reage apenas ao clique ou toque. Os destinos ficam em `src/components/places.ts`. A página local `/uses` também está disponível no About. Passe o cursor sobre um link ou use Tab para destacar o seu objeto. Na tela de toque, um toque no objeto identifica o link e o segundo abre o destino. Os links de texto abrem diretamente.
+Clique em Renan Bez ou use Tab para acessar os cinco links e o controle de som. O Shih Tzu reage apenas ao clique ou toque. Os destinos ficam em `src/components/places.ts`. A bancada e o link no About abrem `uses.renanbez.com`. A Vercel redireciona os links antigos de `/uses` para esse endereço. Passe o cursor sobre um link ou use Tab para destacar o seu objeto. Na tela de toque, um toque no objeto identifica o link e o segundo abre o destino. Os links de texto abrem diretamente.
 
 A câmera orbita até 4° em cada eixo com amortecimento exponencial, seguindo a posição do mouse na janela inteira. Os rótulos ficam acima dos objetos por projeção de pontos 3D. O robô permanece no tapete, com os olhos e a chave de corda animados. Com movimento reduzido a câmera permanece centralizada. A referência de interação foi o [craftz.dog](https://github.com/craftzdog/craftzdog-homepage/tree/main/src/features/diorama).
 

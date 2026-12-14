@@ -1,16 +1,14 @@
-import { PageHead } from '../components/Head'
-import { mdxComponents } from '../components/Mdx'
-import Notes from '../content/uses.mdx'
+import { places } from '../components/places'
 
 export default function Page() {
   return (
     <>
-      <PageHead
-        title="Uses · Renan Bez"
-        description="Desk hardware, Neovim on Arch Linux, homelab rack, headphones, and handhelds used by Renan Bez."
-        path="/uses"
-      />
-      <Notes components={mdxComponents} />
+      <title>What I use · Renan Bez</title>
+      <meta name="description" content="My desk and home server." />
+      <meta httpEquiv="refresh" content={'0;url=' + places.uses.path} />
+      <link rel="canonical" href={places.uses.path} />
+      <h1 id="panel-title">What I use</h1>
+      <a href={places.uses.path}>Open my gear list</a>
     </>
   )
 }

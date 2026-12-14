@@ -238,6 +238,11 @@ for (const [path, title] of Object.entries({
   const text = await response.text()
   assert.equal(response.status, path === '/unlisted-route' ? 404 : 200)
   assert(text.includes(title))
+  if (path === '/uses') {
+    assert(text.includes('http-equiv="refresh" content="0;url=' + places.uses.path + '"'))
+    const { redirects } = JSON.parse(readFileSync('vercel.json', 'utf8'))
+    assert(redirects.some(r => r.source === path && r.destination === places.uses.path && r.permanent))
+  }
   if (path === '/') {
     assert(text.includes('/favicon.svg'))
     assert(!text.includes('Erechim'))

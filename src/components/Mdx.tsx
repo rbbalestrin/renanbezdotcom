@@ -1,8 +1,8 @@
 import type { AnchorHTMLAttributes, HTMLAttributes } from 'react'
 import { Link } from 'waku/router/client'
 
-type InternalRoute = '/' | '/about' | '/works' | '/books' | '/uses' | '/404'
-const INTERNAL_ROUTES = new Set<string>(['/', '/about', '/works', '/books', '/uses', '/404'])
+type InternalRoute = '/' | '/about' | '/works' | '/books' | '/404'
+const INTERNAL_ROUTES = new Set<string>(['/', '/about', '/works', '/books', '/404'])
 
 function MdxHeading(props: HTMLAttributes<HTMLHeadingElement>) {
   return <h1 id="panel-title" {...props} />

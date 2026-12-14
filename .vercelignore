@@ -1,0 +1,8 @@
+*.zip
+*.mp4
+*.blend
+/*.html
+/*.png
+generated_images
+studio
+tests
